@@ -15,7 +15,7 @@ void BatteryMonitor::begin()
 BatteryMonitor::Reading BatteryMonitor::read()
 {
     uint32_t sum = 0;
-    for (uint8_t i = 0; i < _samples; ++i) sum += analogRead(_pin);
+    for (uint8_t i = 0; i < _samples; ++i) sum += static_cast<uint32_t>(analogRead(_pin));
 
     const uint32_t raw = sum / _samples;
     Reading r;

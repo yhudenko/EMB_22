@@ -50,7 +50,8 @@ uint8_t dayOfWeek(uint16_t year, uint8_t month, uint8_t day)
     // Sakamoto's algorithm: 0 = Sunday
     static const uint8_t kOffsets[12] = {0, 3, 2, 5, 0, 3, 5, 1, 4, 6, 2, 4};
     if (month < 3) year -= 1;
-    const uint8_t w = (year + year / 4 - year / 100 + year / 400 + kOffsets[month - 1] + day) % 7;
+    const auto w = static_cast<uint8_t>(
+        (year + year / 4 - year / 100 + year / 400 + kOffsets[month - 1] + day) % 7);
     return w == 0 ? 7 : w;
 }
 
