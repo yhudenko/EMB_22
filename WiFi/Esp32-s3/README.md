@@ -13,6 +13,8 @@
 | arduino_05_http_client | HTTP/HTTPS GET, POST JSON |
 | arduino_06_udp_tcp | UDP та TCP-сервер (ехо) |
 | arduino_07_ap_sta | AP+STA, портал налаштувань, NVS, mDNS |
+| arduino_08_settings | веб-панель налаштувань на GyverLibs/Settings (Wi-Fi, LED, слайдер, статус, збереження в LittleFS) |
+| arduino_09_settings_ws | те саме на WebSocket-версії SettingsESPWS (оновлення пушаться з сервера) |
 | idf_01_scan .. idf_04_http_server | те саме на ESP-IDF: scan, STA, SoftAP, HTTP-сервер |
 
 Демо ESP-IDF вибираються через `scripts/idf_demo.py` + `src/CMakeLists.txt`.
